@@ -1,0 +1,637 @@
+{
+ "name": "Plano",
+ "repo": "plano",
+ "kind": "desktop",
+ "platform": "Windows",
+ "category": "DeveloperApplication",
+ "tagline": {
+  "en": "Write Markdown. See it as you type.",
+  "es": "Escribe Markdown. Míralo mientras escribes."
+ },
+ "subtitle": {
+  "en": "Plano is a free Windows Markdown editor with a live preview next to your text. Open, edit and save .md files, find and replace, and export a clean HTML page. Offline, no account.",
+  "es": "Plano es un editor de Markdown gratuito para Windows con vista previa en vivo junto al texto. Abre, edita y guarda archivos .md, busca y reemplaza y exporta una página HTML limpia. Sin conexión y sin cuenta."
+ },
+ "description": {
+  "en": "Plano is a free, open source Markdown editor for Windows with a live rendered preview, find and replace, and HTML export. Offline, no account.",
+  "es": "Plano es un editor de Markdown gratuito y de código abierto para Windows con vista previa en vivo, buscar y reemplazar y exportación a HTML. Sin conexión y sin cuenta."
+ },
+ "hero_note": {
+  "en": "Free · open source · works offline",
+  "es": "Gratis · código abierto · funciona sin conexión"
+ },
+ "accent": {
+  "light": "#1d1d1f",
+  "dark": "#f5f5f7"
+ },
+ "icon": "assets/icon.png",
+ "og_font": "../_comun/fuentes/Inter-SemiBold.ttf",
+ "screens": {
+  "dividido": {
+   "light": {
+    "en": "capturas/dividido-claro-en.png",
+    "es": "capturas/dividido-claro-es.png"
+   },
+   "dark": {
+    "en": "capturas/dividido-oscuro-en.png",
+    "es": "capturas/dividido-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Plano in split view: Markdown source on the left and the rendered preview on the right",
+    "es": "Plano en vista dividida: el Markdown a la izquierda y la vista previa a la derecha"
+   }
+  },
+  "leer": {
+   "light": {
+    "en": "capturas/leer-claro-en.png",
+    "es": "capturas/leer-claro-es.png"
+   },
+   "dark": {
+    "en": "capturas/leer-oscuro-en.png",
+    "es": "capturas/leer-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Plano in reading view showing a rendered document with a table, code and a task list",
+    "es": "Plano en vista de lectura con un documento con tabla, código y lista de tareas"
+   }
+  },
+  "editar": {
+   "light": {
+    "en": "capturas/editar-claro-en.png",
+    "es": "capturas/editar-claro-es.png"
+   },
+   "dark": {
+    "en": "capturas/editar-oscuro-en.png",
+    "es": "capturas/editar-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Plano in edit view with syntax-highlighted Markdown",
+    "es": "Plano en vista de edición con el Markdown resaltado"
+   }
+  },
+  "buscar": {
+   "light": {
+    "en": "capturas/buscar-claro-en.png",
+    "es": "capturas/buscar-claro-es.png"
+   },
+   "dark": {
+    "en": "capturas/buscar-oscuro-en.png",
+    "es": "capturas/buscar-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Plano find and replace bar with matches highlighted in the text",
+    "es": "Barra de buscar y reemplazar de Plano con las coincidencias resaltadas en el texto"
+   }
+  }
+ },
+ "hero_screen": "dividido",
+ "stats": [
+  {
+   "value": {
+    "en": "Live preview",
+    "es": "Vista previa en vivo"
+   },
+   "label": {
+    "en": "Source and result side by side",
+    "es": "Texto y resultado, lado a lado"
+   }
+  },
+  {
+   "value": {
+    "en": "Offline",
+    "es": "Sin conexión"
+   },
+   "label": {
+    "en": "Nothing leaves your PC",
+    "es": "Nada sale de tu equipo"
+   }
+  },
+  {
+   "value": {
+    "en": "HTML export",
+    "es": "Exporta a HTML"
+   },
+   "label": {
+    "en": "One standalone page",
+    "es": "Una página independiente"
+   }
+  },
+  {
+   "value": {
+    "en": "Free · MIT",
+    "es": "Gratis · MIT"
+   },
+   "label": {
+    "en": "Open source on GitHub",
+    "es": "Código abierto en GitHub"
+   }
+  }
+ ],
+ "features_title": {
+  "en": "A calm place to write.",
+  "es": "Un lugar tranquilo para escribir."
+ },
+ "features": [
+  {
+   "icon": "layers",
+   "title": {
+    "en": "Read, Split or Edit",
+    "es": "Leer, Dividido o Editar"
+   },
+   "text": {
+    "en": "Switch between the preview, both panes or the source with Ctrl+E.",
+    "es": "Cambia entre la vista previa, los dos paneles o el texto con Ctrl+E."
+   }
+  },
+  {
+   "icon": "search",
+   "title": {
+    "en": "Find and replace",
+    "es": "Buscar y reemplazar"
+   },
+   "text": {
+    "en": "Match case, step through hits with F3 and Shift+F3, replace one or all.",
+    "es": "Distingue mayúsculas, salta entre coincidencias con F3 y Mayús+F3, reemplaza una o todas."
+   }
+  },
+  {
+   "icon": "keyboard",
+   "title": {
+    "en": "Formatting shortcuts",
+    "es": "Atajos de formato"
+   },
+   "text": {
+    "en": "Ctrl+B, Ctrl+I, Ctrl+K, headings with Ctrl+1 to 3 and lists. Buttons do the same.",
+    "es": "Ctrl+B, Ctrl+I, Ctrl+K, títulos con Ctrl+1 a 3 y listas. Los botones hacen lo mismo."
+   }
+  },
+  {
+   "icon": "code",
+   "title": {
+    "en": "HTML export",
+    "es": "Exportar a HTML"
+   },
+   "text": {
+    "en": "Save a standalone page. Raw HTML inside the Markdown is escaped, so a file from someone else cannot run code.",
+    "es": "Guarda una página independiente. El HTML crudo dentro del Markdown se escapa, así que un archivo ajeno no puede ejecutar código."
+   }
+  },
+  {
+   "icon": "folder",
+   "title": {
+    "en": "Safe saving",
+    "es": "Guardado seguro"
+   },
+   "text": {
+    "en": "Asks before discarding changes, also when you close the window. Files keep their line endings.",
+    "es": "Pregunta antes de descartar cambios, también al cerrar la ventana. Los archivos conservan sus saltos de línea."
+   }
+  },
+  {
+   "icon": "clock",
+   "title": {
+    "en": "Recent documents",
+    "es": "Documentos recientes"
+   },
+   "text": {
+    "en": "Your last ten files are one click away.",
+    "es": "Tus últimos diez archivos, a un clic."
+   }
+  },
+  {
+   "icon": "chart",
+   "title": {
+    "en": "Live counts",
+    "es": "Contadores en vivo"
+   },
+   "text": {
+    "en": "Words, characters, lines and estimated reading time in the status bar.",
+    "es": "Palabras, caracteres, líneas y tiempo de lectura estimado en la barra de estado."
+   }
+  },
+  {
+   "icon": "download",
+   "title": {
+    "en": "Drop to open",
+    "es": "Suelta para abrir"
+   },
+   "text": {
+    "en": "Drag a .md file onto the window, or pass its path on the command line.",
+    "es": "Arrastra un .md a la ventana o pasa su ruta por línea de comandos."
+   }
+  },
+  {
+   "icon": "globe",
+   "title": {
+    "en": "Light, dark, EN and ES",
+    "es": "Claro, oscuro, EN y ES"
+   },
+   "text": {
+    "en": "Follows your Windows theme. English and Spanish interface.",
+    "es": "Sigue el tema de Windows. Interfaz en español e inglés."
+   }
+  }
+ ],
+ "showcase_title": {
+  "en": "Your text on one side, the result on the other.",
+  "es": "Tu texto a un lado, el resultado al otro."
+ },
+ "showcase": [
+  {
+   "screen": "dividido",
+   "kicker": {
+    "en": "Split view",
+    "es": "Vista dividida"
+   },
+   "title": {
+    "en": "Write and read at once",
+    "es": "Escribe y lee a la vez"
+   },
+   "text": {
+    "en": "The source is highlighted on the left and the rendered page updates on the right as you type.",
+    "es": "El texto se resalta a la izquierda y la página renderizada se actualiza a la derecha mientras escribes."
+   },
+   "points": [
+    {
+     "en": "Headings, lists, quotes and links",
+     "es": "Títulos, listas, citas y enlaces"
+    },
+    {
+     "en": "Tables, code blocks and task lists",
+     "es": "Tablas, bloques de código y listas de tareas"
+    }
+   ]
+  },
+  {
+   "screen": "leer",
+   "kicker": {
+    "en": "Reading view",
+    "es": "Vista de lectura"
+   },
+   "title": {
+    "en": "Just the document",
+    "es": "Solo el documento"
+   },
+   "text": {
+    "en": "Hide the source to proofread the rendered page at full width.",
+    "es": "Oculta el texto para revisar la página renderizada a todo el ancho."
+   },
+   "points": [
+    {
+     "en": "Links open in your browser",
+     "es": "Los enlaces se abren en tu navegador"
+    },
+    {
+     "en": "Code blocks with a copy button",
+     "es": "Bloques de código con botón de copiar"
+    }
+   ]
+  },
+  {
+   "screen": "editar",
+   "kicker": {
+    "en": "Edit view",
+    "es": "Vista de edición"
+   },
+   "title": {
+    "en": "Focus on the words",
+    "es": "Concéntrate en las palabras"
+   },
+   "text": {
+    "en": "A plain editor with Markdown highlighting and a formatting toolbar when you want it.",
+    "es": "Un editor sencillo con el Markdown resaltado y una barra de formato cuando la quieres."
+   },
+   "points": [
+    {
+     "en": "Bold, italic, headings, lists, quote, code and link",
+     "es": "Negrita, cursiva, títulos, listas, cita, código y enlace"
+    },
+    {
+     "en": "Undo and redo as usual",
+     "es": "Deshacer y rehacer como siempre"
+    }
+   ]
+  },
+  {
+   "screen": "buscar",
+   "kicker": {
+    "en": "Find and replace",
+    "es": "Buscar y reemplazar"
+   },
+   "title": {
+    "en": "Change many things at once",
+    "es": "Cambia muchas cosas a la vez"
+   },
+   "text": {
+    "en": "Search the document, see the hit count and replace one match or all of them.",
+    "es": "Busca en el documento, mira cuántas coincidencias hay y reemplaza una o todas."
+   },
+   "points": [
+    {
+     "en": "Optional case matching",
+     "es": "Distinguir mayúsculas opcional"
+    },
+    {
+     "en": "Ctrl+F to open, Esc to close",
+     "es": "Ctrl+F para abrir, Esc para cerrar"
+    }
+   ]
+  }
+ ],
+ "how": {
+  "title": {
+   "en": "Up and running in three steps.",
+   "es": "En marcha en tres pasos."
+  },
+  "steps": [
+   {
+    "title": {
+     "en": "Download",
+     "es": "Descarga"
+    },
+    "text": {
+     "en": "Get the zip from the latest release on GitHub.",
+     "es": "Baja el zip de la última versión en GitHub."
+    }
+   },
+   {
+    "title": {
+     "en": "Unzip and run",
+     "es": "Descomprime y abre"
+    },
+    "text": {
+     "en": "No installer. Open plano.exe.",
+     "es": "Sin instalador. Abre plano.exe."
+    }
+   },
+   {
+    "title": {
+     "en": "Open or drop a file",
+     "es": "Abre o suelta un archivo"
+    },
+    "text": {
+     "en": "Press Ctrl+O, drop a .md on the window, or start typing.",
+     "es": "Pulsa Ctrl+O, suelta un .md en la ventana o empieza a escribir."
+    }
+   }
+  ]
+ },
+ "why": {
+  "intro": {
+   "en": "Plano is a small, local editor. Here is how it compares with two common ways to write Markdown on Windows.",
+   "es": "Plano es un editor pequeño y local. Así se compara con dos formas habituales de escribir Markdown en Windows."
+  },
+  "columns": [
+   {
+    "en": "Typora",
+    "es": "Typora"
+   },
+   {
+    "en": "Notepad (Windows 11)",
+    "es": "Bloc de notas (Windows 11)"
+   }
+  ],
+  "rows": [
+   {
+    "feature": {
+     "en": "Free to use",
+     "es": "Gratis"
+    },
+    "values": [
+     true,
+     {
+      "state": "partial",
+      "text": {
+       "en": "15-day trial, then a paid one-time license",
+       "es": "Prueba de 15 días y luego licencia de pago único"
+      }
+     },
+     {
+      "state": true,
+      "text": {
+       "en": "Included with Windows 11",
+       "es": "Incluido con Windows 11"
+      }
+     }
+    ],
+    "source": {
+     "label": "Typora",
+     "url": "https://support.typora.io/purchase"
+    }
+   },
+   {
+    "feature": {
+     "en": "Markdown shown rendered",
+     "es": "Markdown mostrado ya renderizado"
+    },
+    "values": [
+     {
+      "state": true,
+      "text": {
+       "en": "Side by side with the source",
+       "es": "Junto al texto"
+      }
+     },
+     {
+      "state": true,
+      "text": {
+       "en": "In the same pane as you type",
+       "es": "En el mismo panel mientras escribes"
+      }
+     },
+     {
+      "state": "partial",
+      "text": {
+       "en": "Switch between formatted and syntax view",
+       "es": "Alterna entre vista con formato y vista de sintaxis"
+      }
+     }
+    ],
+    "source": {
+     "label": "Windows Insider Blog",
+     "url": "https://blogs.windows.com/windows-insider/2025/05/30/text-formatting-in-notepad-begin-rolling-out-to-windows-insiders/"
+    }
+   }
+  ],
+  "note": {
+   "en": "Third-party features can change; check each product before deciding. Notepad's Markdown support was announced in May 2025 and keeps evolving.",
+   "es": "Las funciones de terceros pueden cambiar; revisa cada producto antes de decidir. El soporte de Markdown del Bloc de notas se anunció en mayo de 2025 y sigue evolucionando."
+  }
+ },
+ "privacy": {
+  "title": {
+   "en": "Your documents stay yours.",
+   "es": "Tus documentos siguen siendo tuyos."
+  },
+  "text": {
+   "en": "Plano does not connect to the internet. It reads and writes only the files you pick.",
+   "es": "Plano no se conecta a internet. Solo lee y escribe los archivos que eliges."
+  },
+  "points": [
+   {
+    "icon": "lock",
+    "title": {
+     "en": "Written only when you save",
+     "es": "Se escribe solo al guardar"
+    },
+    "text": {
+     "en": "Nothing is saved behind your back. Settings and recent files live in %APPDATA%\\plano\\ajustes.json.",
+     "es": "No se guarda nada a tus espaldas. Los ajustes y recientes viven en %APPDATA%\\plano\\ajustes.json."
+    }
+   },
+   {
+    "icon": "shield",
+    "title": {
+     "en": "Foreign files are safe",
+     "es": "Los archivos ajenos son seguros"
+    },
+    "text": {
+     "en": "Raw HTML in a Markdown file is shown as text and escaped on export.",
+     "es": "El HTML crudo de un Markdown se muestra como texto y se escapa al exportar."
+    }
+   },
+   {
+    "icon": "code",
+    "title": {
+     "en": "Open source",
+     "es": "Código abierto"
+    },
+    "text": {
+     "en": "MIT license. Read the code on GitHub or build it yourself with Rust.",
+     "es": "Licencia MIT. Lee el código en GitHub o compílalo tú con Rust."
+    }
+   }
+  ]
+ },
+ "requirements": {
+  "title": {
+   "en": "Light on requirements.",
+   "es": "Pide muy poco."
+  },
+  "text": {
+   "en": "A single executable, no runtime to install.",
+   "es": "Un solo ejecutable, sin nada más que instalar."
+  },
+  "items": [
+   {
+    "label": {
+     "en": "System",
+     "es": "Sistema"
+    },
+    "text": {
+     "en": "Windows 10 or 11, 64-bit",
+     "es": "Windows 10 u 11, 64 bits"
+    }
+   },
+   {
+    "label": {
+     "en": "Install",
+     "es": "Instalación"
+    },
+    "text": {
+     "en": "None: unzip and run plano.exe",
+     "es": "Ninguna: descomprime y abre plano.exe"
+    }
+   },
+   {
+    "label": {
+     "en": "Files",
+     "es": "Archivos"
+    },
+    "text": {
+     "en": "UTF-8 Markdown. Other encodings open as Latin-1 and save as UTF-8",
+     "es": "Markdown en UTF-8. Otras codificaciones se abren como Latin-1 y se guardan en UTF-8"
+    }
+   },
+   {
+    "label": {
+     "en": "From source",
+     "es": "Desde el código"
+    },
+    "text": {
+     "en": "Rust stable and cargo build --release",
+     "es": "Rust estable y cargo build --release"
+    }
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": {
+    "en": "Does it change my files?",
+    "es": "¿Modifica mis archivos?"
+   },
+   "a": {
+    "en": "Only when you save. Line endings are kept. A file that is not UTF-8 opens as Latin-1 and is saved as UTF-8.",
+    "es": "Solo al guardar. Se conservan los saltos de línea. Un archivo que no es UTF-8 se abre como Latin-1 y se guarda en UTF-8."
+   }
+  },
+  {
+   "q": {
+    "en": "Is it really free?",
+    "es": "¿Es gratis de verdad?"
+   },
+   "a": {
+    "en": "Yes. It is open source under the MIT license, with no ads and no paid tier.",
+    "es": "Sí. Es de código abierto con licencia MIT, sin anuncios ni plan de pago."
+   }
+  },
+  {
+   "q": {
+    "en": "Which Markdown does it render?",
+    "es": "¿Qué Markdown renderiza?"
+   },
+   "a": {
+    "en": "CommonMark with tables, task lists, strikethrough and fenced code blocks.",
+    "es": "CommonMark con tablas, listas de tareas, tachado y bloques de código."
+   }
+  },
+  {
+   "q": {
+    "en": "Can I open a file from the command line?",
+    "es": "¿Puedo abrir un archivo desde la línea de comandos?"
+   },
+   "a": {
+    "en": "Yes: plano.exe notes.md. You can also drop it on the window.",
+    "es": "Sí: plano.exe notas.md. También puedes soltarlo en la ventana."
+   }
+  },
+  {
+   "q": {
+    "en": "Windows warns about an unknown publisher. Is that normal?",
+    "es": "Windows avisa de un editor desconocido. ¿Es normal?"
+   },
+   "a": {
+    "en": "The executable is not code-signed, so SmartScreen may show a warning. The source is public, and you can build the same program yourself with cargo.",
+    "es": "El ejecutable no está firmado, así que SmartScreen puede mostrar un aviso. El código es público y puedes compilar el mismo programa tú mismo con cargo."
+   }
+  },
+  {
+   "q": {
+    "en": "Does it run on macOS or Linux?",
+    "es": "¿Funciona en macOS o Linux?"
+   },
+   "a": {
+    "en": "Releases are built for Windows only. The code is cross-platform Rust, but other systems are untested.",
+    "es": "Las versiones se compilan solo para Windows. El código es Rust multiplataforma, pero otros sistemas no se han probado."
+   }
+  }
+ ],
+ "cta": {
+  "title": {
+   "en": "Write something.",
+   "es": "Escribe algo."
+  },
+  "text": {
+   "en": "Download the zip, run it and open your first .md.",
+   "es": "Descarga el zip, ábrelo y abre tu primer .md."
+  }
+ },
+ "links": {
+  "repo": "https://github.com/eyversp/plano",
+  "readme": "https://github.com/eyversp/plano#readme",
+  "readme_es": "https://github.com/eyversp/plano/blob/main/README-ES.md",
+  "releases": "https://github.com/eyversp/plano/releases",
+  "license": "https://github.com/eyversp/plano/blob/main/LICENSE"
+ }
+}
